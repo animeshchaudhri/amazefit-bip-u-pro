@@ -1,0 +1,20 @@
+# secrets and personal files
+watch_key.txt
+watch_mac.txt
+*.keystore
+*.jks
+airmouse_calibration.json
+inbox/
+recordings/
+.env
+*.env
+
+# build output
+android-app/build/
+*.apk
+*.idsig
+
+# python
+.venv/
+__pycache__/
+*.pyc
