@@ -4,6 +4,8 @@ The Zepp servers stopped letting me pair my Amazfit Bip U Pro, which left a perf
 
 None of this needs root. It works with the stock watch firmware and the normal Gadgetbridge app.
 
+The idea behind all of it is simple. If I own the hardware, I get to use it, whether or not the company that sold it still runs a server for it.
+
 ## What you get
 
 1. **Hermes Watch**, a small Android app. It sits next to Gadgetbridge, answers the watch's Alexa screen, records what you say and sends it to your server. The reply goes back to the watch. It also shows watch battery, steps, live heart rate and the accelerometer, and has a debug page with a raw traffic log.
