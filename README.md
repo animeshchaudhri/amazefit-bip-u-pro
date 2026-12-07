@@ -102,3 +102,7 @@ Huge thanks to the [Gadgetbridge](https://gadgetbridge.org) project. None of thi
 The protocol notes come from watching the Bluetooth traffic and from studying how the official Zepp app talks to the watch, purely so this watch keeps working with free software. No Zepp code is included here.
 
 This project has nothing to do with Amazfit, Zepp or Amazon. Use it at your own risk.
+
+## License
+
+The code is under the MIT license. See [LICENSE](LICENSE).
